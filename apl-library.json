@@ -2,7 +2,7 @@
   "name": "skunk",
   "package": "skunk",
   "version": "1.0.0",
-  "title": "مكتبة skunk — مكتبة skunk للغة APL للغة APL",
+  "title": "مكتبة skunk للغة APL",
   "description": "مكتبة skunk للغة APL. كلمات عربية للغة APL تلف حزمة skunk.",
   "entry": "skunk_funcs.py",
   "license": "PSF-2.0",
