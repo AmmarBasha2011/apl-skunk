@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة skunk للغة APL
 
 مكتبة skunk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skunk`.
